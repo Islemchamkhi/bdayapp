@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday bibiiiii ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Particles -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fas fa-heart"></i>
+            <span>bibi's Birthday</span>
+        </div>
+        <div class="nav-indicator">
+            <span class="page-count">Page <span id="current-page">1</span>/6</span>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Page 1: Welcome -->
+        <section class="page active" id="page1">
+            <div class="page-content">
+                <div class="header-section">
+                    <h1 class="title">Happy 21st Birthday habibi ❤️</h1>
+                    <p class="subtitle">To my amazing man...</p>
+                </div>
+                
+                <div class="message-card">
+                    <div class="heart-pulse">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p class="romantic-text">
+                        Every moment with you is magical, and today we celebrate the most wonderful person in my life
+                    </p>
+                </div>
+
+                <button class="cta-button" onclick="navigateTo(2)">
+                    Begin Your Surprise! 
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+                <div class="interaction-section">
+                    <div class="comment-prompt">
+                        <p>Let's discover our beautiful memories together ✨</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 2: Gallery -->
+<section class="page" id="page2">
+    <div class="page-content">
+        <div class="header-section">
+            <h2 class="section-title">Our Beautiful Gallery</h2>
+            <p class="section-subtitle">Moments I'll cherish forever with you ziiiziii</p>
+        </div>
+
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openMemory(1)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\580840208_2468260256901164_3254288282921790329_n (1).jpg" alt="Our special moment" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">The beginning of us</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openMemory(2)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\581944459_1145598424453898_6965271506757012787_n.jpg" alt="Our adventure" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">Memories to treasure</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openMemory(3)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\579786452_824192330586032_4640133056192143476_n (1).jpg" alt="Our laughter" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">Exploring life together</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openMemory(4)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\578879684_1721925918487391_2617255704750580141_n (1).jpg" alt="Our joy" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">Joyful memories</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openMemory(5)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\577873863_1384660089735522_5208511976850561028_n.jpg" alt="Our love" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">Forever in my heart</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openMemory(6)">
+                    <div class="photo-frame">
+                        <img src="C:\Users\user\Downloads\582426567_1334626727928982_4483164207991170782_n.jpg" alt="Our happiness" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-title"></div>
+                            <div class="photo-date">Pure joy with you</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-stats">
+            <div class="gallery-stat">
+                <div class="stat-number"> enjoy ur 21 bibi</div>
+                
+            </div>
+            <div class="gallery-stat">
+                
+            </div>
+        </div>
+
+        <div class="navigation-buttons">
+            <button class="nav-btn secondary" onclick="navigateTo(1)">
+                <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <button class="nav-btn primary" onclick="navigateTo(3)">
+                Continue <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+        <!-- Page 3: Love Story -->
+        <section class="page" id="page3">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="section-title">Our Love Story</h2>
+                    <p class="section-subtitle">Chapter by chapter, moment by moment</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">First Date</div>
+                        <div class="timeline-content">
+                            <h4>The Beginning</h4>
+                            <p>That magical evening when our story started</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">Special Moment</div>
+                        <div class="timeline-content">
+                            <h4>Growing Together</h4>
+                            <p>Every day with you feels like a blessing we achieve everything together</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">Today</div>
+                        <div class="timeline-content">
+                            <h4>Your 21st Birthday</h4>
+                            <p>Celebrating the amazing man you're becoming and i'm so proud of u</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number">21</div>
+                        <div class="stat-label">Years</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Love</div>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="nav-btn secondary" onclick="navigateTo(2)">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="nav-btn primary" onclick="navigateTo(4)">
+                        Continue <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: Celebration -->
+        <section class="page" id="page4">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="section-title">Let's Celebrate 🎂</h2>
+                    <p class="section-subtitle">21 will be ur best Year</p>
+                </div>
+
+                <div class="celebration-card">
+                    <div class="version-badge">21</div>
+                    <h3>Aziz's Special Edition</h3>
+                    <p>More love, more laughter, more amazing moments together i love u from the bottom of my heart</p>
+                </div>
+
+                <div class="interactive-element">
+                    <div class="confetti-container" id="confetti"></div>
+                    <button class="celebration-btn" onclick="launchConfetti()">
+                        <i class="fas fa-birthday-cake"></i>
+                        click click click
+                    </button>
+                </div>
+
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number">21</div>
+                        <div class="stat-label">Wishes</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Love</div>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="nav-btn secondary" onclick="navigateTo(3)">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="nav-btn primary" onclick="navigateTo(5)">
+                        Continue <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 5: Lights -->
+        <section class="page" id="page5">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="section-title">Light Up My Life 💡</h2>
+                    <p class="section-subtitle">You brighten every moment Habibi</p>
+                </div>
+
+                <div class="lights-container">
+                    <div class="light-grid" id="lightGrid">
+                        <!-- Lights will be generated by JavaScript -->
+                    </div>
+                </div>
+
+                <button class="lights-btn" onclick="toggleLights()">
+                    <i class="fas fa-lightbulb"></i>
+                    <span id="lights-text">Turn On The Lights</span>
+                </button>
+
+                <div class="romantic-message">
+                    <p>"Your love illuminates my world brighter than any star" ✨</p>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button class="nav-btn secondary" onclick="navigateTo(4)">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="nav-btn primary" onclick="navigateTo(6)">
+                        Final Page <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6: Final Message -->
+        <section class="page" id="page6">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="section-title">Happy 21st Birthday My Love! 💝</h2>
+                    <p class="section-subtitle">A special message just for you, habibii/p>
+                </div>
+
+                <div class="final-message">
+                    <div class="message-scroll">
+                       <p>Happy birthday to the boy who makes my heart smile every single day. Today, I celebrate not just your 21st birthday, but the incredible man you’re becoming. Your presence in my life is the greatest gift I could ever receive.</p>
+
+<p>Thank you for your love, your patience, and the way you always make me feel special. You’re the one who fills my life with peace, laughter, and so much love.</p>
+
+<p>Your kindness, strength, intelligence, and beautiful soul inspire me every single day.I’m grateful for every moment by your side.</p>
+
+<p>We’ve grown together in the most beautiful way, and I’m so proud of everything we’ve built. You truly mean the world to me, NHEEEBEKK</p>
+
+<p>I wish you a year filled with:</p>
+<ul class="wishes-list">
+    <li>Endless joy and laughter</li>
+    <li>Beautiful surprises around every corner</li>
+    <li>All the happiness your wonderful heart can hold</li>
+    <li>Dreams that come true</li>
+    <li>A love that grows stronger every single day</li>
+    <li>Success in everything you do</li>
+    <li>Money, abundance, and all the money you deserve </li>
+</ul>
+
+<p>I hope this new year brings you happiness and everything your heart desires. You deserve the absolute best that life has to offer, and I’m so grateful to be part of your journey.</p>
+
+<p class="signature">NHEBEEK BCP,<br>Hobek sousou 💖</p>
+
+                    </div>
+                </div>
+
+                <div class="final-actions">
+                    <button class="restart-btn" onclick="navigateTo(1)">
+                        <i class="fas fa-redo"></i>
+                        Relive the Magic
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Made with <i class="fas fa-heart"></i> for my bibiii</p>
+            <div class="social-links">
+                <button class="social-btn" onclick="shareLove()">
+                    <i class="fas fa-share-alt"></i> Share Love
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
